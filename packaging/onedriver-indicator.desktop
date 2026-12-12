@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Onedriver Indicator
+Comment=Show Onedriver file transfers in the system tray
+Comment[cs]=Zobrazovat přenosy Onedriveru v oznamovací oblasti
+Exec=onedriver-indicator
+Icon=onedriver-indicator
+Terminal=false
+Categories=Utility;
